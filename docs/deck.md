@@ -1,26 +1,35 @@
 # OpenClaw Attention Ring
 
-**One sentence:** OpenClaw buzzes a Huaqiangbei SR16 smart ring with a CALLING pulse to pull you back to work, and a double pulse when a task is done.
+**Claw Hack Shenzhen · 5 December 2026 · Loay Yari**
+
+**One sentence:** OpenClaw buzzes a Huaqiangbei SR16 smart ring so you can put the phone down: FOCUS when it needs you, DONE when a task is finished.
 
 ## Problem
 
-To know when a long task finishes, or when you should refocus, you usually have to hold the phone and watch the screen. That breaks attention and keeps you waiting.
+Long tasks and focus reminders usually live on the phone. You end up holding the screen and waiting, which breaks attention.
 
 ## Idea
 
-OpenClaw is a self-hosted agent that can keep working in the background. Its output should not only be a phone notification. A ring on your finger can nudge you, so you can put the phone down until you are actually needed.
+OpenClaw is a self-hosted agent that can keep working in the background. When it needs you, or when a task finishes, the signal should be on your body — not only on a phone you have to watch. A cheap SR16 smart ring is that output.
 
-## What we learned on this hardware
+## How it works
 
-The SR16 LED matrix cannot show custom text on current firmware. The official call reminder can, and it scrolls CALLING. We mapped that into two signals:
+This ring’s firmware cannot show arbitrary custom text. It can show an official incoming-call alert. We send that official call notification and put a short word in the caller-name field:
 
-1. One CALLING pulse — “look up, I need your attention.”
-2. Two CALLING pulses — “the task is done.”
+1. **FOCUS** (one pulse) — “Look up, I need your attention.”
+2. **DONE** (two pulses) — “The task is finished. You can put the phone away.”
+
+Live tests on this SR16 (firmware V2.3.1) showed those words on the LED matrix.
 
 ## Demo
 
-On the Mac that holds the Bluetooth link, run `nudge.py attention` and `nudge.py done`. The same commands are what the OpenClaw skill will call.
+On the Mac that holds the Bluetooth link, keep the official RWFit app closed on the phone, then run:
 
-## What’s next
+- `nudge.py attention` — the ring shows **FOCUS**
+- `nudge.py done` — the ring shows **DONE**, twice
 
-Finish OpenClaw first-run on this Mac, drop in the `sr16-ring` skill, and let the agent fire these nudges when a task needs you or when it finishes.
+The OpenClaw skill calls these same commands. The app is installed on this Mac; first-run is the remaining setup. Today’s live proof is the ring path the skill will use.
+
+## Why it matters
+
+You can walk away from the phone, stay in flow, and still know when to come back.
