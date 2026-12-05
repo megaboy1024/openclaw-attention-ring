@@ -43,4 +43,3 @@ Use official ChatGPT sign-in or a local model with OpenClaw. Do not attach Curso
 ## Links
 
 - Pitch: [docs/deck.md](docs/deck.md)
-- Demo: [docs/demo-video.md](docs/demo-video.md)
