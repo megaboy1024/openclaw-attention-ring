@@ -2,6 +2,8 @@
 
 **Claw Hack Shenzhen · 5 December 2026 · Loay Yari**
 
+**Slides:** [PDF](./openclaw-attention-ring.pdf) · [PowerPoint](./openclaw-attention-ring.pptx)
+
 **One sentence:** OpenClaw buzzes a Huaqiangbei SR16 smart ring so you can put the phone down: FOCUS when it needs you, DONE when a task is finished.
 
 ## Problem
