@@ -4,11 +4,10 @@ Live demo is on-site at Claw Hack Shenzhen. This page is the stable demo link fr
 
 ## What to show
 
-Keep the official RWFit app closed on the phone. Put the SR16 ring on your finger. On the Mac that holds the Bluetooth link:
+Keep the official RWFit app closed on the phone. Put the SR16 ring on your finger. On the Mac that holds the Bluetooth link, from the repository root (use the project virtualenv if needed):
 
 ```bash
-cd /Users/loayyari/Documents/rwfit-ble
-.venv/bin/python nudge.py attention
+python nudge.py attention
 ```
 
 The ring should scroll **FOCUS** — “look up, the agent needs you.”
@@ -16,7 +15,7 @@ The ring should scroll **FOCUS** — “look up, the agent needs you.”
 Then:
 
 ```bash
-.venv/bin/python nudge.py done
+python nudge.py done
 ```
 
 The ring should scroll **DONE** twice — “the task is finished, you can put the phone down.”

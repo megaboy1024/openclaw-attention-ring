@@ -25,10 +25,11 @@ Live tests on this ring showed those words on the LED matrix.
 
 Keep the official RWFit app closed on the phone. The ring may appear as a Bluetooth mouse on macOS; that is okay. Do not Unbind.
 
+From the repository root, using the project virtualenv if needed:
+
 ```bash
-cd /Users/loayyari/Documents/rwfit-ble
-.venv/bin/python nudge.py attention
-.venv/bin/python nudge.py done
+python nudge.py attention
+python nudge.py done
 ```
 
 If the LED stays dark, put the ring on its charger for a few seconds and run the command again.
